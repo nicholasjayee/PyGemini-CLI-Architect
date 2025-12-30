@@ -1,0 +1,5 @@
+{
+  "name": "PyGemini CLI Architect",
+  "description": "A high-end developer tool to architect, preview, and generate robust Python-based Command Line Interface (CLI) applications powered by Google Gemini. Features a live terminal simulator and customizable code generation templates.",
+  "requestFramePermissions": []
+}
